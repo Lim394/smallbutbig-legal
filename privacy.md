@@ -52,7 +52,7 @@ SmallButBig("이 앱")은 1인 사업자 **스몰벗빅(SmallButBig)** — 대�
 
 시행일: 2026년 12월 17일
 
-길 받기를 쓰실 때와, 길을 받지 않은 기기에서 이동 일정을 출발하실 때(한 번) 대중교통 길과 출발 시각을 셈하려고 아래 가.의 값을 보내고, 휴대폰 위치는 동의하신 뒤 나.의 기능에만 씁니다. 그 밖에는 아무것도 가지 않습니다.
+길 받기를 쓰실 때(이동 일정에 출발지 · 도착지와 대중교통을 고르시면 앱이 걸리는 시간을 한 번 셈하는 것 포함)와, 길을 받지 않은 기기에서 이동 일정을 출발하실 때(한 번) 대중교통 길 · 걸리는 시간 · 출발 시각을 셈하려고 아래 가.의 값을 보내고, 휴대폰 위치는 동의하신 뒤 나.의 기능에만 씁니다. 아래 가.와 나.에 적은 것 말고는 아무것도 가지 않습니다.
 
 **가. 출발지 · 도착지를 고르신 경우**
 
@@ -62,19 +62,21 @@ SmallButBig("이 앱")은 1인 사업자 **스몰벗빅(SmallButBig)** — 대�
 
 - 주소나 이름으로 찾으실 때(길을 셈하는 요청과 따로): 앱이 치신 글자와 고르신 후보를 애플 지도(Apple)에 바로 보내 후보와 고르신 곳의 좌표를 받습니다.
 
+- 지도를 보실 때(길을 셈하는 요청과 따로): 앱이 화면에 보이는 구역을 애플 지도(Apple)에 청해 그 구역의 지도 자료를 받습니다(좌표를 따로 보내지는 않습니다).
+
 - 보관: 중계 서버는 좌표 · 시각을 저장하거나 기록에 남기지 않습니다. 받은 길은 이 기기 안에만 받은 때부터 23시간(출발한 이동의 정류장은 출발부터 12시간) 두고 지우며, 고르신 길의 걸리는 시간만 일정에 저장됩니다.
 
-- 중계 서버는 이 앱이 보낸 부름인지 가리려고 이 설치에서 만든 열쇠 이름(Apple App Attest)을 받아 하루 이용 횟수만 셉니다. 이름 · 메일 · 전화 · Apple 계정 · 광고 식별자는 받지 않습니다.
+- 중계 서버는 이 앱이 보낸 부름인지 가리려고 이 설치에서 만든 열쇠 이름(Apple App Attest)을 받아 하루 이용 횟수만 셉니다. 이름 · 메일 · 전화 · Apple 계정 · 광고 식별자는 받지 않습니다. App Attest를 쓸 수 없는 기기에서는 앱이 열쇠 이름 대신 이 앱 설치마다 만든 번호를 보낼 수 있습니다.
 
 **나. 휴대폰 위치를 쓰시는 경우 — 개인위치정보(위치정보법)**
 
-1. 처리 목적 및 보유기간: 지금 있는 곳에서의 대중교통 길 · 출발 시각 셈(현재 위치로 길 받기), 이동 일정의 길 안내(길 안내), 내릴 곳에 가까워질 때 알림(이동 중 내리기 알림), 고르신 장소 둘레에 들어갈 때 알림(장소 근처 알림). 길 셈에 보내는 위치 말고는 기기 안에서만 쓰고 보내지 않습니다. 회사는 위치를 보유하지 않습니다 — 셈 · 확인이 끝나면 곧바로 파기하고, 받은 길(출발한 자리 포함)은 이 기기 안에만 받은 때부터 23시간(출발한 이동의 정류장은 출발부터 12시간) 두고 지우며(동의를 거두시면 곧바로), 장소 근처 알림의 알린 기록은 이 기기 안에만 둡니다.
+1. 처리 목적 및 보유기간: 지금 있는 곳에서의 대중교통 길 · 출발 시각 셈(현재 위치로 길 받기), 이동 일정의 길 안내(길 안내), 내릴 곳에 가까워질 때 알림(이동 중 내리기 알림), 고르신 장소 둘레에 들어갈 때 알림(장소 근처 알림). 길 셈에 보내는 위치 말고는 기기 안에서만 쓰고 보내지 않습니다. 다만 지도가 휴대폰 위치 둘레를 보이는 동안(지도를 지금 있는 곳으로 옮기신 뒤나 현재 위치로 받은 길을 보실 때)은 앱이 그 둘레를 애플 지도(Apple)에 청해 지도 자료를 받습니다(위치 값을 따로 보내지는 않습니다). 회사는 위치를 보유하지 않습니다 — 셈 · 확인이 끝나면 곧바로 파기하고, 받은 길(출발한 자리 포함)은 이 기기 안에만 받은 때부터 23시간(출발한 이동의 정류장은 출발부터 12시간) 두고 지우며(동의를 거두시면 곧바로), 장소 근처 알림의 알린 기록은 이 기기 안에만 둡니다.
 
 2. 이용 · 제공사실 확인자료의 보유근거 및 보유기간: 위치정보법 제16조 제2항에 따라 위치를 이용 · 제공한 때 · 받는 곳 · 방법을 자동으로 기록합니다(위치 · 주소 · 기기 · 열쇠 이름은 담지 않고, 동의할 때 이 기기에서 만든 기록 번호로만 묶음). 6개월 보관한 뒤 지웁니다.
 
 3. 파기 절차 및 방법: 위치 · 좌표는 셈 · 확인이 끝나면 바로 사라지고(중계 서버도 메모리에만 두고 저장하지 않음), 이 기기에 남는 받은 길(출발한 자리 포함)은 받은 때부터 23시간(출발한 이동의 정류장은 출발부터 12시간)이 지나면 지우며(동의를 거두시면 바로), 확인자료는 6개월이 지난 날 또는 동의를 거두신 때 지체 없이 데이터베이스에서 지웁니다.
 
-4. 제3자 제공에 관한 사항: 길 셈을 위해 가.의 곳(TMAP · 공공 API · 애플 지도 · 중계가 도는 Cloudflare)에 그 부름에 필요한 값만 보냅니다. 이용자가 지정하는 제3자에게 제공하는 서비스는 하지 않습니다.
+4. 제3자 제공에 관한 사항: 가.의 곳(TMAP · 공공 API · 애플 지도 · 중계가 도는 Cloudflare)에 부름마다 필요한 값만 보냅니다. 이용자가 지정하는 제3자에게 제공하는 서비스는 하지 않습니다.
 
 5. 보호조치(위치정보법 제16조): 전송 구간 암호화(앱 ↔ 중계 · 중계 → TMAP · 경기 · TAGO 공공 API는 https · 중계 → 서울 버스 · 서울 지하철 공공 API는 그 기관이 http만 열어 두어 http — 그 부름엔 정류장 번호 · 좌표만 실리고 이용자를 가리키는 값은 없음) · 앱 진본 확인 · 중계 기록에 좌표를 남기지 않는 잠금 · 관리 화면 접근을 위치정보관리책임자 한 사람으로 제한 · 해마다 스스로 점검.
 
@@ -89,7 +91,7 @@ SmallButBig("이 앱")은 1인 사업자 **스몰벗빅(SmallButBig)** — 대�
 처음 휴대폰 위치를 쓰실 때 앱의 동의 장에서 동의를 받습니다. 앱 프로필 › 위치 · 개인정보에서 잠깐 멈추거나(기록은 그대로) 동의를 거두면(기록을 바로 지움) 되고, 이용 기록을 보실 수 있습니다. 메일로도 됩니다. 자세한 것은 「[위치기반서비스 이용약관](https://lim394.github.io/smallbutbig-legal/location)」.
 
 **4. 제3자 제공**
-이 앱은 위 2항에 명시된 Apple(iCloud, CloudKit, App Store 결제, Apple 광고 정보, 애플 지도 검색)과, iPhone · iPad에서 추적을 허용하신 경우의 메타(2항 「광고 효과 재기 — 메타」), 그리고 길 받기를 쓰실 때 길 셈을 위해 3항에 적은 곳(TMAP · 공공 버스 · 지하철 정보 · 애플 지도 · 중계가 도는 Cloudflare)에 그 부름에 필요한 값을 보내는 것 외에는 어떠한 제3자에게도 개인정보를 제공·공유하지 않으며, 누구에게도 판매하지 않습니다. 별도의 회원가입·계정 시스템은 없습니다. 개발자가 보관하는 이용자 정보는 보내 주신 문의(답장 받을 메일 주소 · 전화번호 포함)와, 현재 위치로 길을 받으면 위치정보법에 따른 이용 · 제공사실 확인자료(때 · 받는 곳 · 방법 — 위치 없음 · 6개월 보관한 뒤 지움 · 3항)뿐이며, 메일로 주고받은 문의는 개발자의 메일함(Google Gmail)에 보관됩니다.
+이 앱은 위 2항에 명시된 Apple(iCloud, CloudKit, App Store 결제, Apple 광고 정보, 애플 지도 검색)과, iPhone · iPad에서 추적을 허용하신 경우의 메타(2항 「광고 효과 재기 — 메타」), 그리고 3항에 적은 곳(TMAP · 공공 버스 · 지하철 정보 · 애플 지도 · 중계가 도는 Cloudflare)에 부름마다 필요한 값을 보내는 것 외에는 어떠한 제3자에게도 개인정보를 제공·공유하지 않으며, 누구에게도 판매하지 않습니다. 별도의 회원가입·계정 시스템은 없습니다. 개발자가 보관하는 이용자 정보는 보내 주신 문의(답장 받을 메일 주소 · 전화번호 포함)와, 현재 위치로 길을 받으면 위치정보법에 따른 이용 · 제공사실 확인자료(때 · 받는 곳 · 방법 — 위치 없음 · 6개월 보관한 뒤 지움 · 3항)뿐이며, 메일로 주고받은 문의는 개발자의 메일함(Google Gmail)에 보관됩니다.
 
 **5. 데이터 보관 및 삭제**
 - 기기 내 데이터: 앱을 삭제하면 기기에 저장된 데이터도 함께 삭제됩니다.
@@ -105,7 +107,7 @@ SmallButBig("이 앱")은 1인 사업자 **스몰벗빅(SmallButBig)** — 대�
 개인정보 관련 문의는 **smallbutbig.app@gmail.com**으로 연락해 주세요.
 
 **8. 변경**
-이 방침은 기능 추가 등에 따라 갱신될 수 있으며, 변경 시 이 페이지의 "최종 수정일"이 업데이트됩니다. 3항(길 받기 · 위치)은 바뀌면 적용일 30일 전에 이 페이지에 게시합니다(위치기반서비스 이용약관 제2조와 같게). 처리가 바뀌지 않는 글 바로잡기(낱말 고침 · 빠진 설명 채움)는 바로 고치고 최종 수정일을 바꿉니다.
+이 방침은 기능 추가 등에 따라 갱신될 수 있으며, 변경 시 이 페이지의 "최종 수정일"이 업데이트됩니다. 3항(길 받기 · 위치)은 바뀌면 적용일 30일 전에 이 페이지에 게시합니다(위치기반서비스 이용약관 제2조와 같게). 3항(길 받기 · 위치)의 글 바로잡기(낱말 고침 · 빠진 설명 채움) 가운데 처리(보내는 값 · 받는 곳 · 목적 · 보관)가 바뀌지 않는 것은 바로 고치고 최종 수정일을 바꿉니다. 3항의 보내는 값 · 받는 곳 · 목적이 늘거나 보관이 길어지면 처리가 바뀌는 것으로 보고 위와 같이 30일 전에 게시합니다.
 
 ---
 
@@ -158,7 +160,7 @@ Everything you write in the app (schedules, tasks, notes) stays **on your device
 
 Effective date: December 17, 2026
 
-When you get routes, and once when you set off on a Travel event whose route this device has not received, we send the values in A below to work out the public transit route and departure time; your phone's location is used, after you consent, only for the features in B. Nothing else is sent.
+When you get routes (including when the app works out the travel time once after you choose a start, a destination and public transit for a Travel event), and once when you set off on a Travel event whose route this device has not received, we send the values in A below to work out the public transit route, travel time and departure time; your phone's location is used, after you consent, only for the features in B. Nothing is sent other than what is described in A and B below.
 
 **A. When you choose the start and destination**
 
@@ -168,19 +170,21 @@ When you get routes, and once when you set off on a Travel event whose route thi
 
 - When you search by address or name (separately from requests to work out the route): the app sends what you type and the suggestion you pick directly to Apple Maps (Apple) and receives suggestions and the coordinates of the place you pick.
 
+- When you view a map (separately from requests to work out the route): the app requests the area shown on screen from Apple Maps (Apple) and receives the map data for it; the app does not send coordinates separately.
+
 - Retention: the relay server does not store the coordinates or time or keep them in its logs. A received route is kept only on this device for 23 hours from when it was received (the stops of a Travel event you have set off on: 12 hours from departure) and then deleted, and only the travel time of the route you chose is saved to the event.
 
-- To tell whether a request was sent by this app, the relay server receives the ID of a key created by this installation (Apple App Attest) and counts only the number of uses per day. It does not receive your name, email, phone number, Apple Account or advertising identifier.
+- To tell whether a request was sent by this app, the relay server receives the ID of a key created by this installation (Apple App Attest) and counts only the number of uses per day. It does not receive your name, email, phone number, Apple Account or advertising identifier. On devices that cannot use App Attest, the app may send a number created for each installation of this app instead of the key ID.
 
 **B. If you use your phone's location — personal location information (Korea's Location Information Act)**
 
-1. Purpose of processing and retention period: working out public transit routes and departure times from where you are now (Get routes from your current location), route guidance for Travel events (Route guidance), an alert when you get close to where you get off (Get-off alerts on the go), and an alert when you enter the area around a place you chose (Alerts near places). Apart from the location sent to work out a route, your location is used only on the device and is not sent. We do not keep your location — it is destroyed as soon as the calculation or check is done; a received route (including its starting point) is kept only on this device for 23 hours from when it was received (the stops of a Travel event you have set off on: 12 hours from departure) and then deleted (immediately if you withdraw consent); and the record of alerts from Alerts near places is kept only on this device.
+1. Purpose of processing and retention period: working out public transit routes and departure times from where you are now (Get routes from your current location), route guidance for Travel events (Route guidance), an alert when you get close to where you get off (Get-off alerts on the go), and an alert when you enter the area around a place you chose (Alerts near places). Apart from the location sent to work out a route, your location is used only on the device and is not sent. However, while a map shows the area around your phone's location (after you move the map to where you are now, or when you view a route you got from your current location), the app requests that area from Apple Maps (Apple) and receives the map data for it; the app does not send your location separately. We do not keep your location — it is destroyed as soon as the calculation or check is done; a received route (including its starting point) is kept only on this device for 23 hours from when it was received (the stops of a Travel event you have set off on: 12 hours from departure) and then deleted (immediately if you withdraw consent); and the record of alerts from Alerts near places is kept only on this device.
 
 2. Legal basis and retention period of the use and provision confirmation records: under Article 16(2) of the Location Information Act, we automatically record when your location was used or provided, the recipient and the method (without location, address, device or key ID, and linked only by a record number created on this device when you consented). These records are kept for 6 months and then deleted.
 
 3. Destruction procedure and method: location and coordinates disappear as soon as the calculation or check is done (the relay server, too, holds them only in memory and does not store them); a received route left on this device (including its starting point) is deleted once 23 hours have passed since it was received (the stops of a Travel event you have set off on: once 12 hours have passed since departure), or right away if you withdraw consent; and the confirmation records are deleted from the database without delay on the day 6 months have passed or when you withdraw consent.
 
-4. Provision to third parties: to work out routes, we send only the values each request needs to the recipients in A (TMAP, the public APIs, Apple Maps, and Cloudflare, where the relay runs). We do not offer any service that provides your location to a third party you designate.
+4. Provision to third parties: we send only the values each request needs to the recipients in A (TMAP, the public APIs, Apple Maps, and Cloudflare, where the relay runs). We do not offer any service that provides your location to a third party you designate.
 
 5. Protective measures (Article 16 of the Location Information Act): encryption in transit (https for app ↔ relay and for relay → TMAP, Gyeonggi and TAGO public APIs; http for relay → Seoul bus and Seoul subway public APIs, because those agencies offer only http — those requests carry only stop numbers and coordinates and no value that points to you); an app authenticity check; a lock that keeps coordinates out of the relay's logs; access to the admin screens limited to one person, the Location Information Manager; a self-check every year.
 
@@ -195,7 +199,7 @@ When you get routes, and once when you set off on a Travel event whose route thi
 We ask for your consent on the app's consent screen the first time you use your phone's location. In the app, under Profile › Location & Privacy, you can pause location use (your record stays) or withdraw consent (your record is deleted right away), and you can view your usage record. You can also do this by email. For details, see "[Location-Based Service Terms](https://lim394.github.io/smallbutbig-legal/location)" (Korean).
 
 **4. Third-party sharing**
-Other than Apple (for iCloud sync, CloudKit, App Store payments, Apple Ads information, and Apple Maps search, described above), Meta on iPhone and iPad when you allow tracking (see "Ad measurement — Meta" in section 2), and — when you get routes — sending the values each request needs to the places listed in section 3 (TMAP, public bus and subway information, Apple Maps, and Cloudflare, where the relay runs) to work out the route, this app does not share or provide personal data to any third party, and it sells personal data to no one. There is no account/login system. The only personal data we keep ourselves is the messages you send us (including the reply email address or phone number) and, when you get routes from your current location, the use and provision confirmation records under the Location Information Act (time, recipient and method — no location; kept for 6 months and then deleted; section 3); messages exchanged by email are kept in our mailbox (Google Gmail).
+Other than Apple (for iCloud sync, CloudKit, App Store payments, Apple Ads information, and Apple Maps search, described above), Meta on iPhone and iPad when you allow tracking (see "Ad measurement — Meta" in section 2), and sending the values each request needs to the places listed in section 3 (TMAP, public bus and subway information, Apple Maps, and Cloudflare, where the relay runs), this app does not share or provide personal data to any third party, and it sells personal data to no one. There is no account/login system. The only personal data we keep ourselves is the messages you send us (including the reply email address or phone number) and, when you get routes from your current location, the use and provision confirmation records under the Location Information Act (time, recipient and method — no location; kept for 6 months and then deleted; section 3); messages exchanged by email are kept in our mailbox (Google Gmail).
 
 **5. Retention & deletion**
 - On-device data is deleted when you delete the app.
@@ -211,7 +215,7 @@ This app is not specifically directed at children under 13/14 and does not knowi
 For privacy questions, reach us at **smallbutbig.app@gmail.com**.
 
 **8. Changes**
-This policy may be updated as the app evolves. The "Last updated" date above will reflect any change. If section 3 (Getting routes & location) changes, we post the change on this page 30 days before it takes effect (as in Article 2 of the Location-Based Service Terms). Corrections to the text that do not change how data is processed (fixing wording or filling in a missing explanation) are made right away, and the "Last updated" date is changed.
+This policy may be updated as the app evolves. The "Last updated" date above will reflect any change. If section 3 (Getting routes & location) changes, we post the change on this page 30 days before it takes effect (as in Article 2 of the Location-Based Service Terms). Corrections to the text of section 3 (Getting routes & location) that fix wording or fill in a missing explanation and do not change how data is processed (the values sent, the recipients, the purposes and retention) are made right away, and the "Last updated" date is changed. If, in section 3, the values sent, the recipients or the purposes increase, or data is kept longer, we treat it as a change in processing and post it 30 days in advance, as above.
 
 ---
 
@@ -264,7 +268,7 @@ SmallButBig（「本アプリ」）は、韓国で登録された個人事業者
 
 施行日: 2026年12月17日
 
-経路の取得を使うとき、および経路を受け取っていない端末で移動の予定に出発するとき（一度）、公共交通機関の経路と出発時刻を計算するために下記Aの値を送り、スマートフォンの位置情報は、同意いただいた後にBの機能にだけ使います。それ以外は何も送りません。
+経路の取得を使うとき（移動の予定に出発地・目的地と公共交通機関を選ぶと、アプリが所要時間を一度計算することを含む）、および経路を受け取っていない端末で移動の予定に出発するとき（一度）、公共交通機関の経路・所要時間・出発時刻を計算するために下記Aの値を送り、スマートフォンの位置情報は、同意いただいた後にBの機能にだけ使います。下記A・Bに書いたもの以外は何も送りません。
 
 **A. 出発地・目的地を選んだ場合**
 
@@ -274,19 +278,21 @@ SmallButBig（「本アプリ」）は、韓国で登録された個人事業者
 
 - 住所や名前で探すとき（経路を計算する問い合わせとは別に）：入力した文字と選んだ候補をアプリが Apple マップ（Apple）に直接送り、候補と選んだ場所の座標を受け取ります。
 
+- 地図を見るとき（経路を計算する問い合わせとは別に）：画面に表示している範囲を、アプリが Apple マップ（Apple）に求め、その範囲の地図データを受け取ります（座標を別に送ることはありません）。
+
 - 保管：中継サーバーは座標・時刻を保存せず、記録にも残しません。受け取った経路はこの端末内にだけ、受け取った時から23時間（出発した移動の停留所は出発から12時間）置いた後に削除し、選んだ経路の所要時間だけが予定に保存されます。
 
-- 中継サーバーは、本アプリから送られたリクエストかどうかを見分けるために、このインストールで作られた鍵の ID（Apple App Attest）を受け取り、一日の利用回数だけを数えます。名前・メールアドレス・電話番号・Apple アカウント・広告識別子は受け取りません。
+- 中継サーバーは、本アプリから送られたリクエストかどうかを見分けるために、このインストールで作られた鍵の ID（Apple App Attest）を受け取り、一日の利用回数だけを数えます。名前・メールアドレス・電話番号・Apple アカウント・広告識別子は受け取りません。App Attest を使えない端末では、アプリが鍵の ID の代わりに、本アプリのインストールごとに作った番号を送ることがあります。
 
 **B. スマートフォンの位置情報を使う場合 — 個人位置情報（韓国の位置情報法）**
 
-1. 処理の目的及び保有期間：今いる場所からの公共交通機関の経路・出発時刻の計算（現在地から経路を取得）、移動の予定の経路案内（経路案内）、降りる場所に近づいたときの通知（移動中の降車通知）、選んだ場所の周辺に入ったときの通知（場所の近くの通知）。経路の計算に送る位置情報を除き、位置情報は端末内でだけ使い、送りません。開発者は位置情報を保有しません — 計算・確認が終わるとすぐに破棄し、受け取った経路（出発地点を含む）はこの端末内にだけ、受け取った時から23時間（出発した移動の停留所は出発から12時間）置いた後に削除し（同意を取り消すとすぐに）、場所の近くの通知の通知記録はこの端末内にだけ置きます。
+1. 処理の目的及び保有期間：今いる場所からの公共交通機関の経路・出発時刻の計算（現在地から経路を取得）、移動の予定の経路案内（経路案内）、降りる場所に近づいたときの通知（移動中の降車通知）、選んだ場所の周辺に入ったときの通知（場所の近くの通知）。経路の計算に送る位置情報を除き、位置情報は端末内でだけ使い、送りません。ただし、地図がスマートフォンの位置の周辺を表示している間（地図を今いる場所に移した後、または現在地から取得した経路を見るとき）は、アプリがその周辺を Apple マップ（Apple）に求め、地図データを受け取ります（位置情報を別に送ることはありません）。開発者は位置情報を保有しません — 計算・確認が終わるとすぐに破棄し、受け取った経路（出発地点を含む）はこの端末内にだけ、受け取った時から23時間（出発した移動の停留所は出発から12時間）置いた後に削除し（同意を取り消すとすぐに）、場所の近くの通知の通知記録はこの端末内にだけ置きます。
 
 2. 利用・提供事実確認資料の保有根拠及び保有期間：位置情報法第16条第2項に基づき、位置情報を利用・提供した日時・提供先・方法を自動で記録します（位置・住所・端末・鍵の ID は含めず、同意したときにこの端末で作った記録番号だけで結び付けます）。6か月保管した後に削除します。
 
 3. 破棄の手続及び方法：位置情報・座標は計算・確認が終わるとすぐに消え（中継サーバーもメモリ上にだけ置き、保存しません）、この端末に残る受け取った経路（出発地点を含む）は受け取った時から23時間（出発した移動の停留所は出発から12時間）が過ぎると削除し（同意を取り消すとすぐに）、確認資料は6か月が過ぎた日または同意を取り消したときに、遅滞なくデータベースから削除します。
 
-4. 第三者提供に関する事項：経路の計算のため、Aの送り先（TMAP・公共 API・Apple マップ・中継サーバーが動く Cloudflare）に、そのリクエストに必要な値だけを送ります。利用者が指定する第三者に提供するサービスは行いません。
+4. 第三者提供に関する事項：Aの送り先（TMAP・公共 API・Apple マップ・中継サーバーが動く Cloudflare）に、各リクエストに必要な値だけを送ります。利用者が指定する第三者に提供するサービスは行いません。
 
 5. 保護措置（位置情報法第16条）：通信区間の暗号化（アプリ ↔ 中継、中継 → TMAP・京畿道・TAGO の公共 API は https、中継 → ソウルのバス・ソウルの地下鉄の公共 API はその機関が http しか開いていないため http — そのリクエストには停留所の番号・座標だけが含まれ、利用者を指す値はありません）／アプリの真正性の確認／中継の記録に座標を残さないロック／管理画面へのアクセスを位置情報管理責任者一人に制限／毎年の自己点検。
 
@@ -301,7 +307,7 @@ SmallButBig（「本アプリ」）は、韓国で登録された個人事業者
 初めてスマートフォンの位置情報を使うときに、アプリの同意画面で同意をいただきます。アプリの「プロフィール › 位置情報とプライバシー」で一時停止したり（記録はそのまま）、同意を取り消したり（記録はすぐに削除）でき、利用記録を見ることもできます。メールでも受け付けます。詳しくは「[位置情報サービス利用規約](https://lim394.github.io/smallbutbig-legal/location)」（韓国語）をご覧ください。
 
 **4. 第三者提供**
-本アプリは、上記2項に記載した Apple（iCloud、CloudKit、App Store 決済、Apple 広告の情報、Apple マップの検索）と、iPhone・iPad でトラッキングを許可した場合の Meta（2項「広告の効果測定 — Meta」）、そして経路の取得を使う場合に経路の計算のため3項に記載した送り先（TMAP・公共のバス・地下鉄情報・Apple マップ・中継サーバーが動く Cloudflare）にそのリクエストに必要な値を送ること以外では、いかなる第三者にも個人情報を提供・共有せず、誰にも販売しません。会員登録やアカウントの仕組みはありません。開発者が保管する利用者の情報は、送られたお問い合わせ（返信用のメールアドレス・電話番号を含む）と、現在地から経路を取得した場合の位置情報法に基づく利用・提供事実確認資料（日時・提供先・方法 — 位置情報は含まない・6か月保管した後に削除・3項）だけで、メールでやり取りしたお問い合わせは開発者のメールボックス（Google Gmail）に保管されます。
+本アプリは、上記2項に記載した Apple（iCloud、CloudKit、App Store 決済、Apple 広告の情報、Apple マップの検索）と、iPhone・iPad でトラッキングを許可した場合の Meta（2項「広告の効果測定 — Meta」）、そして3項に記載した送り先（TMAP・公共のバス・地下鉄情報・Apple マップ・中継サーバーが動く Cloudflare）に各リクエストに必要な値を送ること以外では、いかなる第三者にも個人情報を提供・共有せず、誰にも販売しません。会員登録やアカウントの仕組みはありません。開発者が保管する利用者の情報は、送られたお問い合わせ（返信用のメールアドレス・電話番号を含む）と、現在地から経路を取得した場合の位置情報法に基づく利用・提供事実確認資料（日時・提供先・方法 — 位置情報は含まない・6か月保管した後に削除・3項）だけで、メールでやり取りしたお問い合わせは開発者のメールボックス（Google Gmail）に保管されます。
 
 **5. データの保管と削除**
 - 端末内のデータ: アプリを削除すると、端末に保存されたデータも一緒に削除されます。
@@ -317,7 +323,7 @@ SmallButBig（「本アプリ」）は、韓国で登録された個人事業者
 プライバシーに関するお問い合わせは **smallbutbig.app@gmail.com** までご連絡ください。
 
 **8. 変更**
-本ポリシーは機能の追加などに応じて更新されることがあります。変更した場合は、このページの「最終更新日」が更新されます。3項（経路の取得と位置情報）を変更する場合は、適用日の30日前にこのページに掲載します（位置情報サービス利用規約第2条と同じ）。データの処理が変わらない文章の訂正（言葉の修正・抜けていた説明の補足）は、すぐに行い、「最終更新日」を変えます。
+本ポリシーは機能の追加などに応じて更新されることがあります。変更した場合は、このページの「最終更新日」が更新されます。3項（経路の取得と位置情報）を変更する場合は、適用日の30日前にこのページに掲載します（位置情報サービス利用規約第2条と同じ）。3項（経路の取得と位置情報）の文章の訂正（言葉の修正・抜けていた説明の補足）のうち、データの処理（送る値・送り先・目的・保管）が変わらないものは、すぐに行い、「最終更新日」を変えます。3項の送る値・送り先・目的が増えたり、保管期間が長くなったりする場合は、処理が変わるものとみなし、上記と同じく30日前に掲載します。
 
 ---
 
@@ -370,7 +376,7 @@ SmallButBig（“本应用”）由在韩国注册的个体工商户 **SmallButB
 
 生效日期：2026 年 12 月 17 日
 
-在你获取路线时，以及你在尚未收到路线的设备上开始某个出行日程时（一次），为了计算公共交通路线和出发时间，会发送下方（一）中的值；手机位置在你同意后只用于（二）中的功能。除此之外不会发送任何内容。
+在你获取路线时（包括你为出行日程选好出发地、目的地和公共交通后，应用计算一次所需时间），以及你在尚未收到路线的设备上开始某个出行日程时（一次），为了计算公共交通路线、所需时间和出发时间，会发送下方（一）中的值；手机位置在你同意后只用于（二）中的功能。除下方（一）、（二）中所写的内容外，不会发送任何内容。
 
 **（一）选择了出发地和目的地时**
 
@@ -380,19 +386,21 @@ SmallButBig（“本应用”）由在韩国注册的个体工商户 **SmallButB
 
 - 按地址或名称查找时（与计算路线的请求分开）：应用会把你输入的文字和你选中的候选地点直接发送给 Apple 地图（Apple），并取回候选地点及所选地点的坐标。
 
+- 查看地图时（与计算路线的请求分开）：应用会向 Apple 地图（Apple）请求屏幕上所显示的区域，并获取该区域的地图数据（不会另外发送坐标）。
+
 - 保存：中转服务器不会保存坐标和时间，也不会记入日志。收到的路线只保存在这台设备上，自收到时起 23 小时（已出发行程的站点自出发起 12 小时）后删除；只有你所选路线需要的时间会保存到日程中。
 
-- 为了分辨请求是否由本应用发出，中转服务器会接收这次安装生成的密钥 ID（Apple App Attest），并且只统计每天的使用次数。不会接收姓名、电子邮件、电话、Apple 账户或广告标识符。
+- 为了分辨请求是否由本应用发出，中转服务器会接收这次安装生成的密钥 ID（Apple App Attest），并且只统计每天的使用次数。不会接收姓名、电子邮件、电话、Apple 账户或广告标识符。在无法使用 App Attest 的设备上，应用可能会发送为本应用每次安装生成的编号来代替密钥 ID。
 
 **（二）使用手机位置时——个人位置信息（韩国《位置信息法》）**
 
-1. 处理目的及保存期限：计算从你当前所在地点出发的公共交通路线和出发时间（从当前位置获取路线）、出行日程的路线指引（路线指引）、接近下车地点时的提醒（途中下车提醒）、进入你所选地点周边时的提醒（地点附近提醒）。除计算路线时发送的位置外，位置只在设备上使用，不会发送。开发者不保存位置——计算或确认结束后立即销毁；收到的路线（包括出发点）只保存在这台设备上，自收到时起 23 小时（已出发行程的站点自出发起 12 小时）后删除（你撤回同意时立即删除）；地点附近提醒的提醒记录只保存在这台设备上。
+1. 处理目的及保存期限：计算从你当前所在地点出发的公共交通路线和出发时间（从当前位置获取路线）、出行日程的路线指引（路线指引）、接近下车地点时的提醒（途中下车提醒）、进入你所选地点周边时的提醒（地点附近提醒）。除计算路线时发送的位置外，位置只在设备上使用，不会发送。不过，在地图显示你手机位置周边的期间（你把地图移到你当前所在的地点之后，或查看从当前位置获取的路线时），应用会向 Apple 地图（Apple）请求那周边区域并获取地图数据（不会另外发送你的位置）。开发者不保存位置——计算或确认结束后立即销毁；收到的路线（包括出发点）只保存在这台设备上，自收到时起 23 小时（已出发行程的站点自出发起 12 小时）后删除（你撤回同意时立即删除）；地点附近提醒的提醒记录只保存在这台设备上。
 
 2. 使用及提供事实确认资料的保存依据及保存期限：依照《位置信息法》第 16 条第 2 款，自动记录位置被使用或提供的时间、接收方和方式（不包含位置、地址、设备或密钥 ID，只用你同意时在这台设备上生成的记录编号关联）。保存 6 个月后删除。
 
 3. 销毁程序及方法：位置和坐标在计算或确认结束后立即消失（中转服务器也只放在内存中，不会保存）；留在这台设备上的收到的路线（包括出发点）自收到时起满 23 小时（已出发行程的站点自出发起满 12 小时）后删除，你撤回同意时立即删除；确认资料在满 6 个月之日或你撤回同意时，毫不迟延地从数据库中删除。
 
-4. 向第三方提供的相关事项：为计算路线，向（一）中所列的接收方（TMAP、公共 API、Apple 地图、运行中转服务器的 Cloudflare）只发送该请求所需的值。不提供向用户指定的第三方提供位置的服务。
+4. 向第三方提供的相关事项：向（一）中所列的接收方（TMAP、公共 API、Apple 地图、运行中转服务器的 Cloudflare）只发送每次请求所需的值。不提供向用户指定的第三方提供位置的服务。
 
 5. 保护措施（《位置信息法》第 16 条）：传输加密（应用 ↔ 中转、中转 → TMAP、京畿道和 TAGO 公共 API 使用 https；中转 → 首尔公交和首尔地铁公共 API 因相关机构只开放 http 而使用 http——这些请求只携带站点编号和坐标，不含任何指向用户的值）；应用真实性验证；不在中转日志中留下坐标的锁定；管理界面的访问仅限位置信息管理负责人一人；每年自行检查。
 
@@ -407,7 +415,7 @@ SmallButBig（“本应用”）由在韩国注册的个体工商户 **SmallButB
 首次使用手机位置时，会在应用的同意页面征求你的同意。你可以在应用的“我的 › 位置与隐私”中暂停（记录保留）或撤回同意（记录立即删除），也可以查看使用记录。也可以通过邮件办理。详情请见“[位置服务使用条款](https://lim394.github.io/smallbutbig-legal/location)”（韩文）。
 
 **4. 第三方共享**
-除上述第 2 条中说明的 Apple（iCloud 同步、CloudKit、App Store 支付、Apple 广告信息、Apple 地图搜索），在 iPhone 和 iPad 上你允许跟踪时的 Meta（见第 2 条“广告效果衡量 — Meta”），以及你获取路线时为计算路线向第 3 条所列的接收方（TMAP、公共公交和地铁信息、Apple 地图、运行中转服务器的 Cloudflare）发送该请求所需的值之外，本应用不会向任何第三方提供或共享个人信息，也不会向任何人出售个人信息。应用没有注册／登录系统。开发者保存的用户信息只有你发送的消息（包括用于回复的邮箱地址或电话号码），以及你用当前位置获取路线时依照《位置信息法》记录的使用及提供事实确认资料（时间、接收方、方式——不含位置；保存 6 个月后删除；第 3 条）；通过邮件往来的消息保存在开发者的邮箱（Google Gmail）中。
+除上述第 2 条中说明的 Apple（iCloud 同步、CloudKit、App Store 支付、Apple 广告信息、Apple 地图搜索），在 iPhone 和 iPad 上你允许跟踪时的 Meta（见第 2 条“广告效果衡量 — Meta”），以及向第 3 条所列的接收方（TMAP、公共公交和地铁信息、Apple 地图、运行中转服务器的 Cloudflare）发送每次请求所需的值之外，本应用不会向任何第三方提供或共享个人信息，也不会向任何人出售个人信息。应用没有注册／登录系统。开发者保存的用户信息只有你发送的消息（包括用于回复的邮箱地址或电话号码），以及你用当前位置获取路线时依照《位置信息法》记录的使用及提供事实确认资料（时间、接收方、方式——不含位置；保存 6 个月后删除；第 3 条）；通过邮件往来的消息保存在开发者的邮箱（Google Gmail）中。
 
 **5. 数据保留与删除**
 - 设备上的数据：删除应用时，设备上保存的数据也会一并删除。
@@ -423,7 +431,7 @@ SmallButBig（“本应用”）由在韩国注册的个体工商户 **SmallButB
 隐私相关问题请发邮件至 **smallbutbig.app@gmail.com**。
 
 **8. 变更**
-本政策可能随应用的发展而更新，任何变更都会更新本页上方的“最后更新”日期。第 3 条（获取路线与位置）如有变更，将在生效日 30 天前于本页公布（与《位置服务使用条款》第 2 条相同）。不改变处理方式的文字更正（修改措辞、补充遗漏的说明）会立即进行，并更新“最后更新”日期。
+本政策可能随应用的发展而更新，任何变更都会更新本页上方的“最后更新”日期。第 3 条（获取路线与位置）如有变更，将在生效日 30 天前于本页公布（与《位置服务使用条款》第 2 条相同）。第 3 条（获取路线与位置）的文字更正（修改措辞、补充遗漏的说明）中，不改变处理方式（发送的值、接收方、目的、保存）的会立即进行，并更新“最后更新”日期。如果第 3 条中发送的值、接收方或目的增加，或保存期限变长，则视为处理方式变更，并与上文一样在 30 天前公布。
 
 ---
 
@@ -476,7 +484,7 @@ Alles, was du in der App schreibst (Termine, Aufgaben, Notizen), bleibt **auf de
 
 Gültig ab: 17. Dezember 2026
 
-Wenn du Routen abrufst und wenn du auf einem Gerät, das die Route nicht abgerufen hat, zu einem Anfahrt-Termin aufbrichst (einmal), senden wir die Werte aus A unten, um die ÖPNV-Route und die Abfahrtszeit zu berechnen; den Standort deines Smartphones nutzen wir erst nach deiner Einwilligung und nur für die Funktionen in B. Sonst wird nichts gesendet.
+Wenn du Routen abrufst (auch dann, wenn die App einmal die Fahrtdauer berechnet, nachdem du für einen Anfahrt-Termin Start, Ziel und ÖPNV gewählt hast) und wenn du auf einem Gerät, das die Route nicht abgerufen hat, zu einem Anfahrt-Termin aufbrichst (einmal), senden wir die Werte aus A unten, um die ÖPNV-Route, die Fahrtdauer und die Abfahrtszeit zu berechnen; den Standort deines Smartphones nutzen wir erst nach deiner Einwilligung und nur für die Funktionen in B. Außer dem, was unten in A und B steht, wird nichts gesendet.
 
 **A. Wenn du Start und Ziel auswählst**
 
@@ -486,19 +494,21 @@ Wenn du Routen abrufst und wenn du auf einem Gerät, das die Route nicht abgeruf
 
 - Bei der Suche nach Adresse oder Namen (getrennt von Anfragen zur Routenberechnung): Die App sendet das Eingetippte und den gewählten Vorschlag direkt an Apple Karten (Apple) und erhält Vorschläge sowie die Koordinaten des gewählten Ortes.
 
+- Beim Ansehen einer Karte (getrennt von Anfragen zur Routenberechnung): Die App fordert den auf dem Bildschirm angezeigten Bereich bei Apple Karten (Apple) an und erhält die Kartendaten dafür; Koordinaten sendet die App dafür nicht gesondert.
+
 - Aufbewahrung: Der Relay-Server speichert Koordinaten und Zeit nicht und hält sie auch nicht in Protokollen fest. Eine abgerufene Route bleibt nur auf diesem Gerät, 23 Stunden ab dem Abruf (die Haltestellen einer begonnenen Anfahrt 12 Stunden ab der Abfahrt), und wird dann gelöscht; im Termin wird nur die Fahrtdauer der gewählten Route gespeichert.
 
-- Um zu erkennen, ob eine Anfrage von dieser App kommt, erhält der Relay-Server die ID eines Schlüssels, den diese Installation erzeugt hat (Apple App Attest), und zählt nur die Nutzungen pro Tag. Name, E-Mail-Adresse, Telefonnummer, Apple Account und Werbe-ID erhält er nicht.
+- Um zu erkennen, ob eine Anfrage von dieser App kommt, erhält der Relay-Server die ID eines Schlüssels, den diese Installation erzeugt hat (Apple App Attest), und zählt nur die Nutzungen pro Tag. Name, E-Mail-Adresse, Telefonnummer, Apple Account und Werbe-ID erhält er nicht. Auf Geräten, die App Attest nicht nutzen können, kann die App statt der Schlüssel-ID eine Nummer senden, die für jede Installation dieser App erzeugt wird.
 
 **B. Wenn du den Standort deines Smartphones nutzt — personenbezogene Standortinformationen (koreanisches Standortinformationsgesetz)**
 
-1. Zweck der Verarbeitung und Aufbewahrungsdauer: Berechnung von ÖPNV-Routen und Abfahrtszeiten ab deinem aktuellen Ort (Routen ab deinem aktuellen Ort), Routenführung für Anfahrt-Termine (Routenführung), ein Hinweis, wenn du dich deinem Ausstieg näherst (Ausstiegshinweise unterwegs), und ein Hinweis, wenn du den Bereich um einen gewählten Ort betrittst (Hinweise in der Nähe von Orten). Außer dem Standort, der zur Routenberechnung gesendet wird, wird dein Standort nur auf dem Gerät genutzt und nicht gesendet. Wir bewahren deinen Standort nicht auf — er wird vernichtet, sobald Berechnung oder Prüfung abgeschlossen sind; eine abgerufene Route (samt Startpunkt) bleibt nur auf diesem Gerät, 23 Stunden ab dem Abruf (die Haltestellen einer begonnenen Anfahrt 12 Stunden ab der Abfahrt), und wird dann gelöscht (sofort, wenn du deine Einwilligung widerrufst); das Protokoll der Hinweise in der Nähe von Orten bleibt nur auf diesem Gerät.
+1. Zweck der Verarbeitung und Aufbewahrungsdauer: Berechnung von ÖPNV-Routen und Abfahrtszeiten ab deinem aktuellen Ort (Routen ab deinem aktuellen Ort), Routenführung für Anfahrt-Termine (Routenführung), ein Hinweis, wenn du dich deinem Ausstieg näherst (Ausstiegshinweise unterwegs), und ein Hinweis, wenn du den Bereich um einen gewählten Ort betrittst (Hinweise in der Nähe von Orten). Außer dem Standort, der zur Routenberechnung gesendet wird, wird dein Standort nur auf dem Gerät genutzt und nicht gesendet. Solange eine Karte die Umgebung des Standorts deines Smartphones zeigt (nachdem du die Karte zu deinem aktuellen Ort verschoben hast oder wenn du eine Route ansiehst, die du ab deinem aktuellen Ort abgerufen hast), fordert die App allerdings diese Umgebung bei Apple Karten (Apple) an und erhält die Kartendaten dafür; deinen Standort sendet die App dabei nicht gesondert. Wir bewahren deinen Standort nicht auf — er wird vernichtet, sobald Berechnung oder Prüfung abgeschlossen sind; eine abgerufene Route (samt Startpunkt) bleibt nur auf diesem Gerät, 23 Stunden ab dem Abruf (die Haltestellen einer begonnenen Anfahrt 12 Stunden ab der Abfahrt), und wird dann gelöscht (sofort, wenn du deine Einwilligung widerrufst); das Protokoll der Hinweise in der Nähe von Orten bleibt nur auf diesem Gerät.
 
 2. Rechtsgrundlage und Aufbewahrungsdauer der Nachweise über Nutzung und Weitergabe: Nach Artikel 16 Absatz 2 des Standortinformationsgesetzes protokollieren wir automatisch, wann dein Standort genutzt oder weitergegeben wurde, an wen und auf welchem Weg (ohne Standort, Adresse, Gerät oder Schlüssel-ID — verknüpft nur über eine Protokollnummer, die bei deiner Einwilligung auf diesem Gerät erzeugt wurde). Diese Nachweise bewahren wir 6 Monate auf und löschen sie danach.
 
 3. Verfahren und Art der Vernichtung: Standort und Koordinaten verschwinden, sobald Berechnung oder Prüfung abgeschlossen sind (auch der Relay-Server hält sie nur im Arbeitsspeicher und speichert sie nicht); eine abgerufene Route, die auf diesem Gerät bleibt (samt Startpunkt), wird gelöscht, sobald 23 Stunden seit dem Abruf vergangen sind (die Haltestellen einer begonnenen Anfahrt: sobald 12 Stunden seit der Abfahrt vergangen sind), oder sofort, wenn du deine Einwilligung widerrufst; die Nachweise werden an dem Tag, an dem 6 Monate vergangen sind, oder wenn du deine Einwilligung widerrufst, unverzüglich aus der Datenbank gelöscht.
 
-4. Weitergabe an Dritte: Zur Routenberechnung senden wir an die Empfänger aus A (TMAP, die öffentlichen APIs, Apple Karten und Cloudflare, wo der Relay-Server läuft) nur die Werte, die die jeweilige Anfrage braucht. Einen Dienst, der deinen Standort an von dir bestimmte Dritte weitergibt, bieten wir nicht an.
+4. Weitergabe an Dritte: An die Empfänger aus A (TMAP, die öffentlichen APIs, Apple Karten und Cloudflare, wo der Relay-Server läuft) senden wir nur die Werte, die die jeweilige Anfrage braucht. Einen Dienst, der deinen Standort an von dir bestimmte Dritte weitergibt, bieten wir nicht an.
 
 5. Schutzmaßnahmen (Artikel 16 des Standortinformationsgesetzes): Verschlüsselung der Übertragung (https zwischen App und Relay sowie vom Relay zu TMAP und zu den öffentlichen APIs von Gyeonggi und TAGO; http vom Relay zu den öffentlichen APIs für Seouler Busse und die Seouler U-Bahn, weil diese Stellen nur http anbieten — diese Anfragen enthalten nur Haltestellennummern und Koordinaten und keinen Wert, der auf dich verweist); Echtheitsprüfung der App; eine Sperre, die verhindert, dass Koordinaten in die Relay-Protokolle gelangen; Zugriff auf die Verwaltungsoberfläche nur für eine Person, den Beauftragten für Standortinformationen; jährliche Selbstprüfung.
 
@@ -513,7 +523,7 @@ Wenn du Routen abrufst und wenn du auf einem Gerät, das die Route nicht abgeruf
 Wenn du den Standort deines Smartphones zum ersten Mal nutzt, holen wir deine Einwilligung im Einwilligungsbildschirm der App ein. Unter „Profil › Standort & Datenschutz“ in der App kannst du die Nutzung pausieren (das Protokoll bleibt) oder die Einwilligung widerrufen (das Protokoll wird sofort gelöscht) und dein Nutzungsprotokoll ansehen. Das geht auch per E-Mail. Einzelheiten stehen in den „[Nutzungsbedingungen für standortbezogene Dienste](https://lim394.github.io/smallbutbig-legal/location)“ (auf Koreanisch).
 
 **4. Weitergabe an Dritte**
-Außer an Apple (für iCloud-Sync, CloudKit, App-Store-Zahlungen, Apple-Ads-Angaben und Suche in Apple Karten, siehe Punkt 2) und — auf iPhone und iPad, wenn du Tracking erlaubst — an Meta (siehe „Werbemessung — Meta“ unter Punkt 2) sowie abgesehen davon, dass wir beim Routenabruf zur Routenberechnung die Werte, die die jeweilige Anfrage braucht, an die unter Punkt 3 genannten Empfänger (TMAP, öffentliche Bus- und U-Bahn-Daten, Apple Karten und Cloudflare, wo der Relay-Server läuft) senden, gibt diese App keine personenbezogenen Daten an Dritte weiter oder teilt sie; verkauft werden sie an niemanden. Es gibt kein Konto- oder Login-System. Bei uns liegen nur die Nachrichten, die du uns sendest (samt Antwort-E-Mail-Adresse oder Telefonnummer), und, wenn du Routen ab deinem aktuellen Ort abrufst, die Nachweise über Nutzung und Weitergabe nach dem Standortinformationsgesetz (Zeitpunkt, Empfänger und Weg — ohne Standort; 6 Monate aufbewahrt, danach gelöscht; Punkt 3); per E-Mail ausgetauschte Nachrichten liegen in unserem Postfach (Google Gmail).
+Außer an Apple (für iCloud-Sync, CloudKit, App-Store-Zahlungen, Apple-Ads-Angaben und Suche in Apple Karten, siehe Punkt 2) und — auf iPhone und iPad, wenn du Tracking erlaubst — an Meta (siehe „Werbemessung — Meta“ unter Punkt 2) sowie abgesehen davon, dass wir die Werte, die die jeweilige Anfrage braucht, an die unter Punkt 3 genannten Empfänger (TMAP, öffentliche Bus- und U-Bahn-Daten, Apple Karten und Cloudflare, wo der Relay-Server läuft) senden, gibt diese App keine personenbezogenen Daten an Dritte weiter oder teilt sie; verkauft werden sie an niemanden. Es gibt kein Konto- oder Login-System. Bei uns liegen nur die Nachrichten, die du uns sendest (samt Antwort-E-Mail-Adresse oder Telefonnummer), und, wenn du Routen ab deinem aktuellen Ort abrufst, die Nachweise über Nutzung und Weitergabe nach dem Standortinformationsgesetz (Zeitpunkt, Empfänger und Weg — ohne Standort; 6 Monate aufbewahrt, danach gelöscht; Punkt 3); per E-Mail ausgetauschte Nachrichten liegen in unserem Postfach (Google Gmail).
 
 **5. Aufbewahrung & Löschung**
 - Daten auf dem Gerät werden gelöscht, sobald du die App löschst.
@@ -529,7 +539,7 @@ Diese App richtet sich nicht gezielt an Kinder unter 13/14 Jahren und erhebt wis
 Bei Fragen zum Datenschutz erreichst du uns unter **smallbutbig.app@gmail.com**.
 
 **8. Änderungen**
-Diese Erklärung kann sich mit der App weiterentwickeln. Das Datum „Zuletzt aktualisiert“ oben spiegelt jede Änderung wider. Ändert sich Punkt 3 (Routenabruf & Standort), veröffentlichen wir die Änderung 30 Tage vor ihrem Inkrafttreten auf dieser Seite (wie in Artikel 2 der Nutzungsbedingungen für standortbezogene Dienste). Textkorrekturen, die an der Verarbeitung nichts ändern (Wortlaut berichtigen, fehlende Erklärungen ergänzen), nehmen wir sofort vor und ändern das Datum „Zuletzt aktualisiert“.
+Diese Erklärung kann sich mit der App weiterentwickeln. Das Datum „Zuletzt aktualisiert“ oben spiegelt jede Änderung wider. Ändert sich Punkt 3 (Routenabruf & Standort), veröffentlichen wir die Änderung 30 Tage vor ihrem Inkrafttreten auf dieser Seite (wie in Artikel 2 der Nutzungsbedingungen für standortbezogene Dienste). Textkorrekturen an Punkt 3 (Routenabruf & Standort), die den Wortlaut berichtigen oder fehlende Erklärungen ergänzen und an der Verarbeitung (gesendete Werte, Empfänger, Zwecke, Aufbewahrung) nichts ändern, nehmen wir sofort vor und ändern das Datum „Zuletzt aktualisiert“. Kommen in Punkt 3 gesendete Werte, Empfänger oder Zwecke hinzu oder wird länger aufbewahrt, gilt das als Änderung der Verarbeitung, und wir veröffentlichen sie wie oben 30 Tage im Voraus.
 
 ---
 
@@ -582,7 +592,7 @@ SmallButBig ("यह ऐप") को दक्षिण कोरिया म�
 
 लागू होने की तारीख़: 17 दिसंबर 2026
 
-जब आप रास्ते पाने का इस्तेमाल करते हैं, और जब आप किसी ऐसी डिवाइस पर, जिसे रास्ता नहीं मिला है, यात्रा वाले इवेंट के लिए निकलते हैं (एक बार), तब सार्वजनिक परिवहन का रास्ता और निकलने का समय निकालने के लिए हम नीचे (क) में बताए मान भेजते हैं; फ़ोन की लोकेशन आपकी सहमति के बाद सिर्फ़ (ख) की सुविधाओं में इस्तेमाल होती है। इसके अलावा कुछ भी नहीं भेजा जाता।
+जब आप रास्ते पाने का इस्तेमाल करते हैं (इसमें यह भी शामिल है कि यात्रा वाले इवेंट के लिए शुरुआत, मंज़िल और सार्वजनिक परिवहन चुनने पर ऐप एक बार लगने वाला समय निकालता है), और जब आप किसी ऐसी डिवाइस पर, जिसे रास्ता नहीं मिला है, यात्रा वाले इवेंट के लिए निकलते हैं (एक बार), तब सार्वजनिक परिवहन का रास्ता, लगने वाला समय और निकलने का समय निकालने के लिए हम नीचे (क) में बताए मान भेजते हैं; फ़ोन की लोकेशन आपकी सहमति के बाद सिर्फ़ (ख) की सुविधाओं में इस्तेमाल होती है। नीचे (क) और (ख) में बताई गई बातों के अलावा कुछ भी नहीं भेजा जाता।
 
 **(क) जब आप शुरुआत और मंज़िल चुनते हैं**
 
@@ -592,19 +602,21 @@ SmallButBig ("यह ऐप") को दक्षिण कोरिया म�
 
 - पते या नाम से खोजने पर (रास्ता निकालने के अनुरोधों से अलग): ऐप आपका टाइप किया हुआ टेक्स्ट और आपका चुना सुझाव सीधे Apple नक़्शा (Apple) को भेजता है और सुझाव व चुनी गई जगह के निर्देशांक पाता है।
 
+- नक़्शा देखते समय (रास्ता निकालने के अनुरोधों से अलग): ऐप स्क्रीन पर दिख रहा हिस्सा Apple नक़्शा (Apple) से माँगता है और उस हिस्से का नक़्शा डेटा लेता है; ऐप निर्देशांक अलग से नहीं भेजता।
+
 - रखना: रिले सर्वर निर्देशांक और समय न सहेजता है, न रिकॉर्ड में दर्ज करता है। मिला हुआ रास्ता सिर्फ़ इसी डिवाइस में, मिलने के समय से 23 घंटे (जिस यात्रा पर आप निकल चुके हैं, उसके स्टॉप निकलने के समय से 12 घंटे) रखकर मिटा दिया जाता है, और आपके चुने रास्ते में लगने वाला समय ही इवेंट में सहेजा जाता है।
 
-- यह पहचानने के लिए कि अनुरोध इसी ऐप ने भेजा है या नहीं, रिले सर्वर इस इंस्टॉलेशन में बनी एक कुंजी की ID (Apple App Attest) लेता है और सिर्फ़ हर दिन के इस्तेमाल की संख्या गिनता है। नाम, ईमेल, फ़ोन, Apple खाता या विज्ञापन पहचानकर्ता उसे नहीं मिलते।
+- यह पहचानने के लिए कि अनुरोध इसी ऐप ने भेजा है या नहीं, रिले सर्वर इस इंस्टॉलेशन में बनी एक कुंजी की ID (Apple App Attest) लेता है और सिर्फ़ हर दिन के इस्तेमाल की संख्या गिनता है। नाम, ईमेल, फ़ोन, Apple खाता या विज्ञापन पहचानकर्ता उसे नहीं मिलते। जिन डिवाइस पर App Attest इस्तेमाल नहीं हो सकता, उन पर ऐप कुंजी की ID की जगह इस ऐप के हर इंस्टॉलेशन के लिए बनाया गया एक नंबर भेज सकता है।
 
 **(ख) अगर आप फ़ोन की लोकेशन इस्तेमाल करते हैं — व्यक्तिगत लोकेशन जानकारी (कोरिया का लोकेशन जानकारी अधिनियम)**
 
-1. प्रोसेसिंग का मक़सद और रखने की अवधि: आप अभी जहाँ हैं वहाँ से सार्वजनिक परिवहन का रास्ता और निकलने का समय निकालना (आपके वर्तमान स्थान से रास्ते), यात्रा वाले इवेंट के लिए रास्ते का मार्गदर्शन (रास्ते का मार्गदर्शन), उतरने की जगह के पास पहुँचने पर सूचना (रास्ते में उतरने की सूचना), और आपकी चुनी जगह के आसपास पहुँचने पर सूचना (जगह के पास सूचना)। रास्ता निकालने के लिए भेजी जाने वाली लोकेशन के अलावा लोकेशन सिर्फ़ डिवाइस में इस्तेमाल होती है और भेजी नहीं जाती। हम लोकेशन नहीं रखते — गणना या जाँच पूरी होते ही उसे नष्ट कर दिया जाता है; मिला हुआ रास्ता (शुरुआती जगह समेत) सिर्फ़ इसी डिवाइस में, मिलने के समय से 23 घंटे (जिस यात्रा पर आप निकल चुके हैं, उसके स्टॉप निकलने के समय से 12 घंटे) रखकर मिटा दिया जाता है (सहमति वापस लेते ही तुरंत); और जगह के पास सूचना का सूचना-रिकॉर्ड सिर्फ़ इसी डिवाइस में रहता है।
+1. प्रोसेसिंग का मक़सद और रखने की अवधि: आप अभी जहाँ हैं वहाँ से सार्वजनिक परिवहन का रास्ता और निकलने का समय निकालना (आपके वर्तमान स्थान से रास्ते), यात्रा वाले इवेंट के लिए रास्ते का मार्गदर्शन (रास्ते का मार्गदर्शन), उतरने की जगह के पास पहुँचने पर सूचना (रास्ते में उतरने की सूचना), और आपकी चुनी जगह के आसपास पहुँचने पर सूचना (जगह के पास सूचना)। रास्ता निकालने के लिए भेजी जाने वाली लोकेशन के अलावा लोकेशन सिर्फ़ डिवाइस में इस्तेमाल होती है और भेजी नहीं जाती। हालाँकि, जब तक नक़्शा आपके फ़ोन की लोकेशन के आसपास का हिस्सा दिखाता है (नक़्शे को उस जगह पर ले जाने के बाद जहाँ आप अभी हैं, या अपने वर्तमान स्थान से लिया गया रास्ता देखते समय), तब तक ऐप वह आसपास का हिस्सा Apple नक़्शा (Apple) से माँगता है और उसका नक़्शा डेटा लेता है; ऐप आपकी लोकेशन अलग से नहीं भेजता। हम लोकेशन नहीं रखते — गणना या जाँच पूरी होते ही उसे नष्ट कर दिया जाता है; मिला हुआ रास्ता (शुरुआती जगह समेत) सिर्फ़ इसी डिवाइस में, मिलने के समय से 23 घंटे (जिस यात्रा पर आप निकल चुके हैं, उसके स्टॉप निकलने के समय से 12 घंटे) रखकर मिटा दिया जाता है (सहमति वापस लेते ही तुरंत); और जगह के पास सूचना का सूचना-रिकॉर्ड सिर्फ़ इसी डिवाइस में रहता है।
 
 2. उपयोग और देने के तथ्य की पुष्टि वाले रिकॉर्ड रखने का आधार और अवधि: लोकेशन जानकारी अधिनियम के अनुच्छेद 16(2) के तहत लोकेशन कब इस्तेमाल हुई या दी गई, किसे और किस तरीके से — यह अपने-आप दर्ज होता है (इसमें लोकेशन, पता, डिवाइस या कुंजी की ID नहीं होती; यह सिर्फ़ सहमति देते समय इस डिवाइस पर बने रिकॉर्ड नंबर से जुड़ा रहता है)। ये रिकॉर्ड 6 महीने रखकर मिटा दिए जाते हैं।
 
 3. नष्ट करने की प्रक्रिया और तरीका: लोकेशन और निर्देशांक गणना या जाँच पूरी होते ही मिट जाते हैं (रिले सर्वर भी उन्हें सिर्फ़ मेमोरी में रखता है, सहेजता नहीं); इस डिवाइस में रहने वाला मिला हुआ रास्ता (शुरुआती जगह समेत) मिलने के समय से 23 घंटे (जिस यात्रा पर आप निकल चुके हैं, उसके स्टॉप निकलने के समय से 12 घंटे) बीतने पर मिटा दिया जाता है, या सहमति वापस लेते ही तुरंत; और पुष्टि वाले रिकॉर्ड 6 महीने पूरे होने के दिन या सहमति वापस लेने पर बिना देर किए डेटाबेस से मिटा दिए जाते हैं।
 
-4. तीसरे पक्ष को देने से जुड़ी बातें: रास्ता निकालने के लिए (क) में बताए पाने वालों (TMAP, सार्वजनिक API, Apple नक़्शा, और Cloudflare जिस पर रिले चलता है) को सिर्फ़ उस अनुरोध के लिए ज़रूरी मान भेजे जाते हैं। आपके तय किए किसी तीसरे पक्ष को लोकेशन देने वाली कोई सेवा हम नहीं देते।
+4. तीसरे पक्ष को देने से जुड़ी बातें: (क) में बताए पाने वालों (TMAP, सार्वजनिक API, Apple नक़्शा, और Cloudflare जिस पर रिले चलता है) को सिर्फ़ हर अनुरोध के लिए ज़रूरी मान भेजे जाते हैं। आपके तय किए किसी तीसरे पक्ष को लोकेशन देने वाली कोई सेवा हम नहीं देते।
 
 5. सुरक्षा के उपाय (लोकेशन जानकारी अधिनियम का अनुच्छेद 16): भेजने के रास्ते में एन्क्रिप्शन (ऐप ↔ रिले और रिले → TMAP, ग्योंगगी व TAGO के सार्वजनिक API: https; रिले → सियोल बस और सियोल मेट्रो के सार्वजनिक API: http, क्योंकि वे संस्थाएँ सिर्फ़ http खुला रखती हैं — उन अनुरोधों में सिर्फ़ स्टॉप नंबर और निर्देशांक होते हैं, उपयोगकर्ता की ओर इशारा करने वाला कोई मान नहीं); ऐप के असली होने की जाँच; रिले के रिकॉर्ड में निर्देशांक न छोड़ने वाला लॉक; एडमिन स्क्रीन तक पहुँच सिर्फ़ एक व्यक्ति — लोकेशन जानकारी प्रबंधन अधिकारी — तक सीमित; हर साल ख़ुद जाँच।
 
@@ -619,7 +631,7 @@ SmallButBig ("यह ऐप") को दक्षिण कोरिया म�
 पहली बार फ़ोन की लोकेशन इस्तेमाल करते समय ऐप की सहमति स्क्रीन पर आपसे सहमति ली जाती है। ऐप में "प्रोफ़ाइल › लोकेशन और निजता" में आप इसे कुछ देर के लिए रोक सकते हैं (रिकॉर्ड बना रहता है) या सहमति वापस ले सकते हैं (रिकॉर्ड तुरंत मिट जाता है), और उपयोग रिकॉर्ड देख सकते हैं। यह ईमेल से भी हो सकता है। ज़्यादा जानकारी के लिए "[लोकेशन-आधारित सेवा की शर्तें](https://lim394.github.io/smallbutbig-legal/location)" (कोरियाई में) देखें।
 
 **4. तीसरे पक्ष को साझा करना**
-ऊपर बिंदु 2 में बताए गए Apple (iCloud सिंक, CloudKit, App Store भुगतान, Apple Ads की जानकारी, Apple नक़्शा खोज) और — iPhone और iPad पर ट्रैकिंग की अनुमति देने पर — Meta (बिंदु 2 में "विज्ञापन का असर मापना — Meta" देखें) के अलावा, और साथ ही रास्ते पाने का इस्तेमाल करने पर रास्ता निकालने के लिए बिंदु 3 में बताए पाने वालों (TMAP, सार्वजनिक बस व मेट्रो जानकारी, Apple नक़्शा, और Cloudflare जिस पर रिले चलता है) को उस अनुरोध के लिए ज़रूरी मान भेजने के अलावा, यह ऐप किसी भी तीसरे पक्ष को व्यक्तिगत जानकारी न देता है, न साझा करता है, और किसी को भी नहीं बेचता। ऐप में खाता/लॉगिन जैसी कोई व्यवस्था नहीं है। हमारे पास सिर्फ़ वे संदेश रहते हैं जो आप हमें भेजते हैं (जवाब का ईमेल पता या फ़ोन नंबर भी), और वर्तमान स्थान से रास्ता पाने पर लोकेशन जानकारी अधिनियम के तहत उपयोग और देने के तथ्य की पुष्टि वाले रिकॉर्ड (समय, पाने वाला, तरीका — लोकेशन नहीं; 6 महीने रखकर मिटा दिए जाते हैं; बिंदु 3); ईमेल से हुई बातचीत हमारे मेलबॉक्स (Google Gmail) में रहती है।
+ऊपर बिंदु 2 में बताए गए Apple (iCloud सिंक, CloudKit, App Store भुगतान, Apple Ads की जानकारी, Apple नक़्शा खोज) और — iPhone और iPad पर ट्रैकिंग की अनुमति देने पर — Meta (बिंदु 2 में "विज्ञापन का असर मापना — Meta" देखें) के अलावा, और साथ ही बिंदु 3 में बताए पाने वालों (TMAP, सार्वजनिक बस व मेट्रो जानकारी, Apple नक़्शा, और Cloudflare जिस पर रिले चलता है) को हर अनुरोध के लिए ज़रूरी मान भेजने के अलावा, यह ऐप किसी भी तीसरे पक्ष को व्यक्तिगत जानकारी न देता है, न साझा करता है, और किसी को भी नहीं बेचता। ऐप में खाता/लॉगिन जैसी कोई व्यवस्था नहीं है। हमारे पास सिर्फ़ वे संदेश रहते हैं जो आप हमें भेजते हैं (जवाब का ईमेल पता या फ़ोन नंबर भी), और वर्तमान स्थान से रास्ता पाने पर लोकेशन जानकारी अधिनियम के तहत उपयोग और देने के तथ्य की पुष्टि वाले रिकॉर्ड (समय, पाने वाला, तरीका — लोकेशन नहीं; 6 महीने रखकर मिटा दिए जाते हैं; बिंदु 3); ईमेल से हुई बातचीत हमारे मेलबॉक्स (Google Gmail) में रहती है।
 
 **5. डेटा रखना और मिटाना**
 - डिवाइस का डेटा: ऐप हटाते ही डिवाइस में सहेजा डेटा भी मिट जाता है।
@@ -635,4 +647,4 @@ SmallButBig ("यह ऐप") को दक्षिण कोरिया म�
 गोपनीयता से जुड़े सवालों के लिए **smallbutbig.app@gmail.com** पर लिखें।
 
 **8. बदलाव**
-ऐप के विकसित होने के साथ यह नीति अपडेट हो सकती है। किसी भी बदलाव पर ऊपर दी गई "अंतिम अपडेट" की तारीख़ बदल दी जाएगी। बिंदु 3 (रास्ते पाना और लोकेशन) में बदलाव होने पर हम उसे लागू होने की तारीख़ से 30 दिन पहले इस पेज पर डालेंगे (लोकेशन-आधारित सेवा की शर्तों के अनुच्छेद 2 की तरह)। टेक्स्ट के जिन सुधारों से प्रोसेसिंग नहीं बदलती (शब्द ठीक करना, छूटा हुआ विवरण जोड़ना), उन्हें तुरंत किया जाता है और "अंतिम अपडेट" की तारीख़ बदल दी जाती है।
+ऐप के विकसित होने के साथ यह नीति अपडेट हो सकती है। किसी भी बदलाव पर ऊपर दी गई "अंतिम अपडेट" की तारीख़ बदल दी जाएगी। बिंदु 3 (रास्ते पाना और लोकेशन) में बदलाव होने पर हम उसे लागू होने की तारीख़ से 30 दिन पहले इस पेज पर डालेंगे (लोकेशन-आधारित सेवा की शर्तों के अनुच्छेद 2 की तरह)। बिंदु 3 (रास्ते पाना और लोकेशन) के टेक्स्ट के जिन सुधारों (शब्द ठीक करना, छूटा हुआ विवरण जोड़ना) से प्रोसेसिंग (भेजे जाने वाले मान, पाने वाले, मक़सद, रखना) नहीं बदलती, उन्हें तुरंत किया जाता है और "अंतिम अपडेट" की तारीख़ बदल दी जाती है। अगर बिंदु 3 में भेजे जाने वाले मान, पाने वाले या मक़सद बढ़ते हैं, या जानकारी ज़्यादा समय तक रखी जाती है, तो हम इसे प्रोसेसिंग में बदलाव मानेंगे और ऊपर की तरह 30 दिन पहले इस पेज पर डालेंगे।
